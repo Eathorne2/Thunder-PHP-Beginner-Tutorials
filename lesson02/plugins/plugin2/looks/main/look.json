@@ -1,0 +1,9 @@
+{
+    "name": "Main",
+    "version": "1.0.0",
+    "plugin": "plugin2",
+    "plugin_requires": "^1.0.0",
+    "author": "",
+    "thumbnail": "thumbnail.png",
+    "description": "Default look for Plugin2."
+}
