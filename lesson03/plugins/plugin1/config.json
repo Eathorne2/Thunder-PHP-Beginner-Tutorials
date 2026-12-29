@@ -1,0 +1,38 @@
+{
+    "name": "Plugin1",
+    "id": "plugin1",
+    "version": "1.0.0",
+    "core_requires": "^1.0.0",
+    "description": "",
+    "author": "",
+    "website": "",
+    "thumbnail": "thumbnail.png",
+    "look": "main",
+    "active": true,
+    "index": 10,
+    "permissions": [
+        {
+            "name": "Manage Plugin1",
+            "slug": "plugin1.manage",
+            "group": "Plugin1",
+            "description": "Manage records belonging to this plugin."
+        }
+    ],
+    "routes": {
+        "base": {"default": "plugin1"},
+        "on": ["plugin"],
+        "off": [],
+        "routes": [
+            {
+                "method": "GET",
+                "pattern": "/@base",
+                "name": "plugin1.index"
+            }
+        ]
+    },
+    "callbacks": {
+        "actions": [],
+        "filters": []
+    },
+    "dependencies": {}
+}
