@@ -1,0 +1,38 @@
+{
+    "name": "Analytics",
+    "id": "analytics",
+    "version": "1.0.0",
+    "core_requires": "^1.0.0",
+    "description": "",
+    "author": "",
+    "website": "",
+    "thumbnail": "thumbnail.png",
+    "look": "main",
+    "active": true,
+    "index": 2,
+    "permissions": [
+        {
+            "name": "Manage Analytics",
+            "slug": "analytics.manage",
+            "group": "Analytics",
+            "description": "Manage records belonging to this plugin."
+        }
+    ],
+    "routes": {
+        "base": {"default": "all"},
+        "on": ["all"],
+        "off": [],
+        "routes": [
+            {
+                "method": "GET",
+                "pattern": "/@base",
+                "name": "analytics.index"
+            }
+        ]
+    },
+    "callbacks": {
+        "actions": [],
+        "filters": []
+    },
+    "dependencies": {}
+}
