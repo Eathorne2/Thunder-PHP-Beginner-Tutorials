@@ -1,0 +1,38 @@
+{
+    "name": "Promotions",
+    "id": "promotions",
+    "version": "1.0.0",
+    "core_requires": "^1.0.0",
+    "description": "",
+    "author": "",
+    "website": "",
+    "thumbnail": "thumbnail.png",
+    "look": "main",
+    "active": true,
+    "index": 10,
+    "permissions": [
+        {
+            "name": "Manage Promotions",
+            "slug": "promotions.manage",
+            "group": "Promotions",
+            "description": "Manage records belonging to this plugin."
+        }
+    ],
+    "routes": {
+        "base": {"default": "promotions"},
+        "on": ["products"],
+        "off": [],
+        "routes": [
+            {
+                "method": "GET",
+                "pattern": "/@base",
+                "name": "promotions.index"
+            }
+        ]
+    },
+    "callbacks": {
+        "actions": [],
+        "filters": []
+    },
+    "dependencies": {}
+}
